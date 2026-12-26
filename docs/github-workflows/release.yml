@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags: [ 'v*' ]
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.1
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.1'
+          extensions: json
+
+      - name: Run Tests
+        run: php tests/test-clubpulse.php
+
+      - name: Build POSIX ZIP Archives
+        run: bash scripts/build-zip.sh "${GITHUB_REF_NAME#v}"
+
+      - name: Upload Release Assets
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/clubpulse-football.zip
+            dist/clubpulse-football-*.zip
+          generate_release_notes: true
