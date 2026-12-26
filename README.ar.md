@@ -5,6 +5,7 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-0E7C42.svg)](LICENSE)
 [![WordPress](https://img.shields.io/badge/WordPress-6.2_--_6.8%2B-21759B.svg)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-7.4_--_8.3-777BB4.svg)](https://www.php.net/)
+[![CI](https://github.com/ABOURAYAN2019/clubpulse-football-wp/actions/workflows/ci.yml/badge.svg)](https://github.com/ABOURAYAN2019/clubpulse-football-wp/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/ABOURAYAN2019/clubpulse-football-wp?color=0E7C42)](https://github.com/ABOURAYAN2019/clubpulse-football-wp/releases)
 
 **[English](README.md)** · **[Français](README.fr.md)** · **[العربية](README.ar.md)**
